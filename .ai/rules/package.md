@@ -31,8 +31,14 @@ Dokumentace Comgate: https://apidoc.comgate.cz/api/rest/, https://apidoc.comgate
 - Webhook vrací 2xx jen při úspěchu. Při dočasné chybě (Comgate nedostupný) vrátit 5xx, Comgate notifikaci zopakuje.
 - Opakované platby: balíček jen strhává (`chargeRecurring()`), plán, období, souhlasy a doklady patří do aplikace. Každé stržení má nový `refId`.
 
+## Loga plateb (od 1.5.0)
+- Zdroj: balík log Comgate „Loga komplet 11_2024“ a https://help.comgate.eu/docs/loga-a-udaje-na-webu. SVG v `resources/svg/` připravil Claude (oříznutý viewBox, bez stylů). Ručně neupravovat.
+- Podle obchodních podmínek Comgate musí být v patičce webu loga Visa a Mastercard. Doporučeno logo Comgate s odkazem na https://www.comgate.eu a případně Apple Pay a Google Pay.
+- Loga se nepřebarvují. Pro tmavé pozadí jsou soubory `*-white` / `*-dark` (Apple Pay a Google Pay bílé verze: bílý text, „G“ v Google Pay zůstává barevné).
+- SVG inline, bez publikování assetů a bez `<img>`.
+
 ## Co balíček nedělá
-- Žádné UI, Blade ani Livewire.
+- Žádné UI, Blade ani Livewire. Jediná výjimka: loga plateb (`resources/svg/`, komponenty `<x-comgate::logos>` a `<x-comgate::logo>`, úkol 006). Jen vykreslení log, žádná logika plateb, žádný Tailwind ani daisyUI.
 - Žádné migrace a modely objednávek nebo předplatného (stav plateb drží aplikace). Pokud by to někdy mělo přibýt, jen jako volitelná vrstva po dohodě s Petrem.
 - Žádné odkazy na konkrétní aplikaci (it-elektro, ŘídímTo).
 
@@ -45,4 +51,4 @@ Dokumentace Comgate: https://apidoc.comgate.cz/api/rest/, https://apidoc.comgate
 ## Vydání
 - Postup v `RELEASE_CHECKLIST.md`. Release notes do `RELEASE_NOTES_vX.Y.Z.md`.
 - `composer validate --strict` musí projít.
-- Necommituj a netaguj. To dělá Petr.
+- Po úkolu commit, push a tag dělá Cursor sám (rozhodnutí Petra 14. 12. 2026).

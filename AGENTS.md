@@ -48,4 +48,4 @@ This repository is a Laravel package for Comgate Merchant REST API v2.0 integrat
 ## Detailed Rules and Tasks
 - Detailed rules (Czech) are in `.ai/rules/package.md`; the index is `.ai/rules/index.md`. They take precedence over this summary.
 - Work items are in `.ai/tasks/NNN-*.md`; status overview in `.ai/tasks/README.md`. Update the status when a task is done.
-- Do not commit or tag; the maintainer does that.
+- After each task commit, push and tag (see the task file and RELEASE_CHECKLIST.md).
