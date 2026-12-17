@@ -11,6 +11,6 @@ Stavy: `todo` · `doing` · `done` · `blocked`
 | 003 | Webhook pro více obchodů a volitelná kontrola IP | done |
 | 004 | Aserce a simulace webhooku v `Comgate::fake()` | done |
 | 005 | CI pro PHP 8.5 a vydání 1.4.0 | done |
-| 006 | Loga plateb jako Blade komponenty, vydání 1.5.0 | todo |
+| 006 | Loga plateb jako Blade komponenty, vydání 1.5.0 | done |
 
 Pořadí: 001 → 002 → 003 → 004 → 005 (003 navazuje na 001) → 006. Na 1.5.0 čeká ŘídímTo 144.

@@ -1,6 +1,6 @@
 # 006 – Loga plateb jako Blade komponenty, vydání 1.5.0
 
-Stav: todo
+Stav: done
 
 ## Cíl
 Balíček dodá loga Comgate, Visa, Mastercard, Apple Pay a Google Pay jako inline SVG Blade komponenty pro světlé i tmavé pozadí. Aplikace pak nemají vlastní kopie log v `public/images/payments`.

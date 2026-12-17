@@ -23,6 +23,8 @@ class ComgateServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->loadViewsFrom(__DIR__.'/../resources/views', 'comgate');
+
         $this->publishes([
             __DIR__.'/../config/comgate.php' => config_path('comgate.php'),
         ], 'comgate-config');

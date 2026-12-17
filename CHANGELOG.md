@@ -6,6 +6,12 @@ The format is based on Keep a Changelog.
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-17
+
+### Added
+
+- Inline SVG payment logos `<x-comgate::logo>` and `<x-comgate::logos>` for Comgate, Visa, Mastercard, Apple Pay and Google Pay. Dark backgrounds use the `*-white` or `*-dark` files. Nothing is published to `public/`.
+
 ## [1.4.0] - 2026-11-16
 
 ### Added

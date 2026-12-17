@@ -22,6 +22,7 @@ Clean, reusable Laravel package for Comgate Merchant REST API v2.0 integration w
 - Webhook endpoint with secret verification, status API confirmation, and required `code=0&message=OK` response
 - `Comgate::fake()` test double with recorded calls and configurable responses
 - Operation-specific exceptions for common Comgate API failures
+- Inline SVG payment logos for the site footer (`<x-comgate::logo>`, `<x-comgate::logos>`)
 
 ## Installation
 
@@ -574,6 +575,28 @@ $fake = Comgate::fake([
 ## Official API Reference
 
 - https://apidoc.comgate.cz/en/api/rest/
+
+## Loga plateb
+
+Visa and Mastercard belong in the site footer when you accept those cards through Comgate. Apple Pay and Google Pay are optional and only belong there when those methods are enabled. The logos are inline SVG, so the application does not copy them into `public/`. Do not recolor them.
+
+```blade
+<x-comgate::logos tone="light" :comgate="true" :height="24" />
+
+<x-comgate::logos
+    tone="dark"
+    :methods="['visa', 'mastercard', 'apple-pay', 'google-pay']"
+    :comgate="true"
+/>
+
+<x-comgate::logo name="visa" tone="dark" :height="24" />
+```
+
+`tone` is `light` or `dark`. On a dark background the component picks `visa-white`, `apple-pay-white`, `google-pay-white`, `comgate-horizontal-dark` or `comgate-square-dark`. Mastercard is the same file in both tones. The default `methods` are Visa and Mastercard. `comgate="true"` adds the horizontal Comgate logo inside a link to `https://www.comgate.eu`. A slot renders under the logos. Pass `class` and other attributes to the root element. There is no Tailwind.
+
+Comgate recommends this sentence in the terms: Comgate a.s. je licencovaná platební instituce pod dohledem ČNB.
+
+Rules: [Loga a údaje na webu](https://help.comgate.eu/docs/loga-a-udaje-na-webu).
 
 ## Testing
 
