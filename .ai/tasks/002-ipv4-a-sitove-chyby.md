@@ -25,3 +25,10 @@ Volání API projde IP whitelistem Comgate i na serveru s IPv6. Aplikace pozná 
 
 ## Po dokončení
 - Stav do `.ai/tasks/README.md`.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Volání API projde IP whitelistem Comgate i na serveru s IPv6. Aplikace pozná chybu, kterou má smysl opakovat.
+- **Odchylky:** nesoulad — stav v README je done, commit `^002:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen

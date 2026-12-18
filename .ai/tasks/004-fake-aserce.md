@@ -27,3 +27,10 @@ Aplikace píše testy plateb čitelně, bez ručního procházení `calls()`.
 
 ## Po dokončení
 - Stav do `.ai/tasks/README.md`.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Aplikace píše testy plateb čitelně, bez ručního procházení calls().
+- **Odchylky:** nesoulad — stav v README je done, commit `^004:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen

@@ -34,3 +34,10 @@ Balíček dodá loga Comgate, Visa, Mastercard, Apple Pay a Google Pay jako inli
 
 ## Po dokončení
 - Stav v `.ai/tasks/README.md` na done, commit `006: Loga plateb 1.5.0`, push, tag `v1.5.0` a push tagu (postup v `RELEASE_CHECKLIST.md`).
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Balíček dodá loga Comgate, Visa, Mastercard, Apple Pay a Google Pay jako inline SVG Blade komponenty pro světlé i tmavé pozadí. Aplikace pak nemají vlastní kopie log v public/images/payments. Commity: 006: Loga plateb 1.5.0.
+- **Odchylky:** neznámé (doplněno zpětně)
+- **Commit:** 9948ee5 006: Loga plateb 1.5.0

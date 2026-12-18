@@ -27,3 +27,10 @@ Webhook funguje i pro druhý obchod Comgate (`withCredentials()`). Volitelně ov
 
 ## Po dokončení
 - Stav do `.ai/tasks/README.md`.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** Webhook funguje i pro druhý obchod Comgate (withCredentials()). Volitelně ověří, že požadavek přišel z IP Comgate.
+- **Odchylky:** nesoulad — stav v README je done, commit `^003:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen

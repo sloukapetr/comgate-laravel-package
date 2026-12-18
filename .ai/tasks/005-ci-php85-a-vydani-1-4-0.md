@@ -24,3 +24,10 @@ CI testuje i kombinaci, na které běží produkční aplikace (PHP 8.5 + Larave
 
 ## Po dokončení
 - Stav do `.ai/tasks/README.md`.
+
+## Zpráva pro Clauda
+_Doplněno zpětně 18. 12. 2026._
+- **Stav:** done
+- **Co je hotové:** CI testuje i kombinaci, na které běží produkční aplikace (PHP 8.5 + Laravel 13), a úkoly 001–004 vyjdou jako 1.4.0.
+- **Odchylky:** nesoulad — stav v README je done, commit `^005:` v gitu není (doplněno zpětně)
+- **Commit:** nenalezen
